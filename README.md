@@ -1339,4 +1339,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/99likhitha/Leetcode_solutions/tree/master/0020-valid-parentheses) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/99likhitha/Leetcode_solutions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
